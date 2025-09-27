@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Phase Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-moon"></i> Moon Phase Calculator</h1>
+            <p class="tagline">Discover the current moon phase and explore lunar cycles</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="moon-display">
+                <div class="moon-canvas" id="moonCanvas"></div>
+                <div class="moon-info">
+                    <div class="phase-name" id="phaseName">Loading...</div>
+                    <div class="illumination" id="illumination">Illumination: --%</div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <div class="date-picker">
+                    <label for="dateSelect"><i class="fas fa-calendar-alt"></i> Select Date:</label>
+                    <input type="date" id="dateSelect" value="">
+                </div>
+                
+                <div class="additional-info">
+                    <h3 class="info-title">Moon Details</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="info-label">Age</div>
+                            <div class="info-value" id="moonAge">-- days</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Distance</div>
+                            <div class="info-value" id="moonDistance">-- km</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Sign</div>
+                            <div class="info-value" id="zodiacSign">--</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Next Full Moon</div>
+                            <div class="info-value" id="nextFullMoon">-- days</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>Fetching moon data...</p>
+                </div>
+                
+                <div class="error" id="errorMessage"></div>
+                
+                <div class="actions">
+                    <button id="todayBtn"><i class="fas fa-calendar-day"></i> Today</button>
+                    <button class="share" id="shareBtn"><i class="fas fa-share-alt"></i> Share</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Moon Phase Calculator &copy; 2025 | Data provided by <a href="https://weather-api.com" style="color: #667eea;">Weather API</a></p>
+        </footer>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
